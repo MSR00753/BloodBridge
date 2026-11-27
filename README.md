@@ -23,9 +23,28 @@ The main pages include Home, About Us, Find Blood, donor and general user regist
 3. The search query selects verified, available donors with the requested blood group. It calculates distance from their stored coordinates using the Haversine formula and keeps matches within **5 km**, nearest first.
 4. The server returns JSON and the frontend updates the results dynamically with donor details and distance.
 
-## Tech stack
+## Technology stack
 
-PHP with PDO and session-based authentication, MySQL or MariaDB, HTML, CSS, and vanilla JavaScript. Donor search uses browser geolocation and OpenStreetMap Nominatim for reverse geocoding.
+| Layer | Technology |
+| --- | --- |
+| Frontend | HTML5, custom CSS, and vanilla JavaScript |
+| Backend | PHP with an MVC-style structure and a front controller at `public/index.php` |
+| Database | MySQL-compatible schema, PDO, and prepared statements for parameterized queries |
+| Asynchronous requests | AJAX with the Fetch API and JSON responses |
+| Validation | JavaScript form validation and PHP server-side validation |
+| Authentication | PHP sessions, user roles, `password_hash()`, and `password_verify()` |
+| Location | Browser Geolocation API, OpenStreetMap Nominatim for reverse geocoding, and Haversine distance in SQL |
+
+## Development tools
+
+| Tool | Purpose |
+| --- | --- |
+| VS Code | Editing PHP, HTML, CSS, and JavaScript |
+| Apache and XAMPP | Running the application locally |
+| phpMyAdmin or MySQL CLI | Importing the database schema and inspecting local records |
+| PHP development server | Running a local demo from the command line |
+| draw.io / diagrams.net | Editing the ER and use-case diagrams |
+| Git and GitHub | Version control and repository hosting |
 
 ## Run locally
 
