@@ -1,13 +1,27 @@
 # BloodBridge
 
-BloodBridge is a PHP and MySQL course project that connects people who need blood with registered donors nearby. It includes donor and user accounts, location-based search, blood requests, and an admin dashboard.
+BloodBridge is a web-based **Blood Donor Management and Emergency Blood Finder** built as a course project. It helps people find registered donors by blood group and proximity, and gives administrators a place to manage donor records and blood requests.
 
-## Features
+## Problem and aim
 
-- Register as a donor or general user, sign in, and update your profile.
-- Find verified, available donors with the requested blood group within 5 km. Results are sorted by distance using the Haversine formula.
-- Submit blood requests with patient, hospital, date, and contact details.
-- Use the admin dashboard to manage user and donor records, verify donors, and review blood requests.
+During an emergency, people often search social media posts or contact personal networks to find blood. Contact details and availability can be outdated, and it can take time to tell who is nearby. BloodBridge brings donor registration, administrator verification, and distance-based search into one application.
+
+## Features by role
+
+| Role | What you can do |
+| --- | --- |
+| Donor | Register with a blood group, contact information, and NID for verification. View and update your profile, including donation information such as your last donation date and total donations. |
+| General user | Create an account, update your profile, find nearby donors, and submit a blood request with patient, hospital, date, and contact details. |
+| Administrator | View dashboard statistics, manage donor and user records, verify donors, and review blood requests. |
+
+The main pages include Home, About Us, Find Blood, donor and general user registration, login, profile pages, and the admin dashboard. The course prototype also includes forgot-password and reset-password screens.
+
+## How nearby donor search works
+
+1. Select a blood group and allow the browser to obtain your current location.
+2. The frontend sends the blood group and coordinates to PHP using the Fetch API.
+3. The search query selects verified, available donors with the requested blood group. It calculates distance from their stored coordinates using the Haversine formula and keeps matches within **5 km**, nearest first.
+4. The server returns JSON and the frontend updates the results dynamically with donor details and distance.
 
 ## Tech stack
 
