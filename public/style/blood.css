@@ -1,0 +1,140 @@
+/* Beginner-Friendly Blood Search CSS */
+
+/* Simple Card Styling */
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Form Container Layout */
+.find-blood-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows wrapping on small screens */
+    gap: 30px;
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.find-blood-form-col {
+    flex: 1; /* Takes up left half */
+    min-width: 300px;
+}
+
+.map-card {
+    flex: 1; /* Takes up right half */
+    min-width: 300px;
+    height: 400px;
+    overflow: hidden;
+}
+
+/* Form Inputs */
+.field {
+    margin-bottom: 15px;
+}
+
+.field label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Prevents padding from breaking width */
+    font-size: 14px;
+}
+
+/* Donor Results Page */
+.search-results-section {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.search-results-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.donor-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-left: 5px solid #d62839; /* Red highlight on left edge */
+}
+
+/* Badges (Tags like Blood Group or Status) */
+.badge {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-red {
+    background-color: #ffe6e6;
+    color: #d62839;
+}
+
+.badge-success {
+    background-color: #e6ffe6;
+    color: #28a745;
+}
+
+/* Popup Modals */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-box {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 400px;
+    text-align: center;
+}
+
+.popup-contact-info {
+    text-align: left;
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.popup-contact-info strong {
+    display: inline-block;
+    width: 80px; /* Aligns the labels */
+}
+
+/* Responsive Fixes */
+@media (max-width: 600px) {
+    .donor-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
