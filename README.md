@@ -57,7 +57,7 @@ The main pages include Home, About Us, Find Blood, donor and general user regist
    mysql -u root -p < database/schema.sql
    ```
 
-   With XAMPP, you can import `database/schema.sql` in phpMyAdmin. The sample database config uses `localhost`, user `root`, and an empty password. Update `config/database.php` locally if your settings differ.
+   If your MySQL root account has an empty password, omit `-p`. With XAMPP, you can also import `database/schema.sql` in phpMyAdmin. The sample database config uses `localhost`, user `root`, and an empty password. Update `config/database.php` locally if your settings differ.
 
 3. Start PHP's development server from the repository root.
 
@@ -89,6 +89,20 @@ The main pages include Home, About Us, Find Blood, donor and general user regist
 | `diagrams/` | Editable draw.io ER and use-case diagrams |
 | `proposal.md` | Original course proposal and planned scope |
 
-## Demo scope
+## Privacy and demo scope
 
-Run this course prototype locally with fictional records. Password recovery is a prototype without email or OTP verification, and donor search returns contact details. Public deployment would require verified account recovery and consent controls for donor data.
+Use fictional records when running this course prototype. Donor registration collects sensitive information, including NID, contact details, and location. Before a public deployment, the search response should expose only approximate distance and contact details the donor has agreed to share. The prototype's password recovery flow requires verified email or OTP delivery before production use.
+
+## Roadmap
+
+- Add verified password recovery, an auditable donor verification process, and tighter controls on access to personal data.
+- Expand donation history, blood request tracking, and emergency alerts with email, SMS, or push notifications.
+- Explore hospital integration, donation certificates, donor feedback, and reporting.
+- Explore maps, multilingual support, a mobile app, and improved donor matching.
+
+## Design documentation
+
+- [Course proposal](proposal.md)
+- [ER diagram](diagrams/BloodLink_ER_Diagram.drawio)
+- [Use-case diagram](diagrams/UseCase_Diagram.drawio)
+- [Design details](diagrams/details.md)
